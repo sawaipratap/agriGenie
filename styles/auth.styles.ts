@@ -1,0 +1,268 @@
+import { StyleSheet } from 'react-native';
+
+export const authStyles = StyleSheet.create({
+    // Modern Design (Currently Used)
+    loginContainerNew: {
+        flex: 1,
+        backgroundColor: '#F5F9F6',
+    },
+    loginHeaderNew: {
+        backgroundColor: '#2E7D32',
+        paddingTop: 20,
+        paddingBottom: 40,
+        paddingHorizontal: 24,
+        borderBottomLeftRadius: 30,
+        borderBottomRightRadius: 30,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.15,
+        shadowRadius: 8,
+        elevation: 6,
+    },
+    loginTitleNew: {
+        fontSize: 28,
+        fontWeight: 'bold',
+        color: '#FFFFFF',
+        textAlign: 'center',
+        marginBottom: 8,
+    },
+    loginSubtitleNew: {
+        fontSize: 15,
+        color: 'rgba(255, 255, 255, 0.9)',
+        textAlign: 'center',
+    },
+    loginScrollNew: {
+        flex: 1,
+    },
+    loginScrollContentNew: {
+        padding: 24,
+    },
+    socialLoginContainerNew: {
+        flexDirection: 'row',
+        justifyContent: 'center',
+        gap: 16,
+        marginTop: 8,
+        marginBottom: 24,
+    },
+    socialButtonNew: {
+        width: 56,
+        height: 56,
+        backgroundColor: '#FFFFFF',
+        borderRadius: 16,
+        justifyContent: 'center',
+        alignItems: 'center',
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.1,
+        shadowRadius: 4,
+        elevation: 3,
+        borderWidth: 1,
+        borderColor: '#E0E0E0',
+    },
+    socialButtonTextNew: {
+        fontSize: 24,
+        fontWeight: 'bold',
+        color: '#2E7D32',
+    },
+    socialLogo: {
+        width: 32,
+        height: 32,
+        resizeMode: 'contain',
+    },
+    separatorContainerNew: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        marginVertical: 24,
+    },
+    separatorLineNew: {
+        flex: 1,
+        height: 1,
+        backgroundColor: '#DDD',
+    },
+    separatorTextNew: {
+        color: '#666',
+        paddingHorizontal: 16,
+        fontSize: 13,
+    },
+    inputContainerNew: {
+        marginBottom: 20,
+    },
+    inputLabel: {
+        fontSize: 14,
+        fontWeight: '600',
+        color: '#333',
+        marginBottom: 8,
+    },
+    inputWrapper: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: '#FFFFFF',
+        borderRadius: 12,
+        paddingHorizontal: 16,
+        height: 52,
+        borderWidth: 1,
+        borderColor: '#E0E0E0',
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 1 },
+        shadowOpacity: 0.05,
+        shadowRadius: 2,
+        elevation: 1,
+    },
+    inputIconNew: {
+        fontSize: 20,
+        marginRight: 12,
+    },
+    inputIconPro: {
+        marginRight: 12,
+    },
+    inputFieldNew: {
+        flex: 1,
+        fontSize: 15,
+        color: '#1A1A1A',
+    },
+    forgotPasswordButtonNew: {
+        alignSelf: 'flex-end',
+        marginBottom: 24,
+        marginTop: -8,
+    },
+    forgotPasswordTextNew: {
+        color: '#4CAF50',
+        fontSize: 14,
+        fontWeight: '500',
+    },
+    loginButtonNew: {
+        backgroundColor: '#4CAF50',
+        paddingVertical: 16,
+        borderRadius: 12,
+        alignItems: 'center',
+        marginTop: 8,
+        marginBottom: 20,
+        shadowColor: '#4CAF50',
+        shadowOffset: { width: 0, height: 4 },
+        shadowOpacity: 0.3,
+        shadowRadius: 6,
+        elevation: 4,
+    },
+    loginButtonTextNew: {
+        color: '#FFFFFF',
+        fontSize: 16,
+        fontWeight: 'bold',
+    },
+    signUpLinkContainerNew: {
+        flexDirection: 'row',
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginTop: 8,
+    },
+    signUpPromptText: {
+        color: '#666',
+        fontSize: 14,
+    },
+    signUpLinkTextNew: {
+        color: '#4CAF50',
+        fontSize: 14,
+        fontWeight: '600',
+    },
+
+    // Old Design (Kept for compatibility)
+    loginContainer: {
+        flex: 1,
+        backgroundColor: '#4CAF50',
+    },
+    loginScroll: {
+        padding: 25,
+        paddingTop: 50,
+    },
+    loginTitle: {
+        fontSize: 32,
+        fontWeight: 'bold',
+        color: '#fff',
+        textAlign: 'center',
+        marginBottom: 10,
+    },
+    loginSubtitle: {
+        fontSize: 16,
+        color: '#fff',
+        textAlign: 'center',
+        marginBottom: 30,
+    },
+    socialLoginContainer: {
+        flexDirection: 'row',
+        justifyContent: 'center',
+        gap: 15,
+        marginBottom: 20,
+    },
+    socialButton: {
+        width: 50,
+        height: 50,
+        backgroundColor: '#fff',
+        borderRadius: 8,
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+    socialButtonText: {
+        fontSize: 24,
+        fontWeight: 'bold',
+        color: '#4CAF50',
+    },
+    separatorContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        marginVertical: 20,
+    },
+    separatorLine: {
+        flex: 1,
+        height: 1,
+        backgroundColor: '#fff',
+    },
+    separatorText: {
+        color: '#fff',
+        paddingHorizontal: 15,
+        fontSize: 14,
+    },
+    inputContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: '#90EE90',
+        borderRadius: 8,
+        paddingHorizontal: 15,
+        marginBottom: 15,
+        height: 50,
+    },
+    inputIcon: {
+        fontSize: 20,
+        marginRight: 10,
+    },
+    inputField: {
+        flex: 1,
+        fontSize: 16,
+        color: '#2E7D32',
+    },
+    forgotPasswordButton: {
+        alignSelf: 'flex-end',
+        marginBottom: 20,
+    },
+    forgotPasswordText: {
+        color: '#fff',
+        fontSize: 14,
+    },
+    loginButton: {
+        backgroundColor: '#1B5E20',
+        paddingVertical: 15,
+        borderRadius: 8,
+        alignItems: 'center',
+        marginBottom: 20,
+    },
+    loginButtonText: {
+        color: '#fff',
+        fontSize: 18,
+        fontWeight: '600',
+    },
+    signUpLink: {
+        alignItems: 'center',
+    },
+    signUpLinkText: {
+        color: '#fff',
+        fontSize: 14,
+    },
+});
